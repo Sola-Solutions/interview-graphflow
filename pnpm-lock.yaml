@@ -73,6 +73,12 @@ importers:
         specifier: ^5.4.2
         version: 5.8.3
 
+  packages/schemas:
+    dependencies:
+      zod:
+        specifier: ^3.22.4
+        version: 3.25.57
+
 packages:
 
   /@alloc/quick-lru@5.2.0:
@@ -11259,7 +11265,6 @@ packages:
 
   /zod@3.25.57:
     resolution: {integrity: sha512-6tgzLuwVST5oLUxXTmBqoinKMd3JeesgbgseXeFasKKj8Q1FCZrHnbqJOyiEvr4cVAlbug+CgIsmJ8cl/pU5FA==}
-    dev: true
 
   /zustand@4.5.7(@types/react@18.3.23)(react@18.3.1):
     resolution: {integrity: sha512-CHOUy7mu3lbD6o6LJLfllpjkzhHXSBlX8B9+qPddUsIfeF5S/UZ5q0kmCsnRqT1UHFQZchNFDDzMbQsuesHWlw==}

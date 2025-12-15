@@ -10,5 +10,5 @@
     "moduleResolution": "NodeNext",
     "types": ["node"]
   },
-  "include": ["shared", "frontend/src"]
+  "include": ["packages", "frontend/src"]
 } 
