@@ -17,7 +17,7 @@ import ReactFlow, {
 import 'reactflow/dist/style.css';
 
 import { processNodeConnections } from '../api/client';
-import { Schemas } from '../../../shared/schemas';
+import { Schemas } from '../../../packages/schemas';
 
 const initialNodes: Node[] = [];
 const initialEdges: Edge[] = [];
